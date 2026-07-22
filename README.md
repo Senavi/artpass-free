@@ -20,16 +20,24 @@ Add the skill to Claude (Settings → Capabilities → Skills, or drop the folde
 
 One screen, rebuilt per direction with zero design instructions in the prompt — see the demos in the release assets / linked post.
 
-## Artpass Pro
+## ⭐ Artpass Pro
 
-The Free Edition is a genuine subset, not a crippled trial. Artpass Pro adds:
+The Free Edition is a genuine subset, not a crippled trial. **Artpass Pro** adds:
 
-- **3 more directions**: Neon System (Solo Leveling "system window" aesthetic), Pixel Art (real sprite discipline: bevels, steps() motion, character-map sprites), Sci-Fi HUD (tactical FUI: chamfered plates, targeting brackets, telemetry voice).
-- **Game Construction layer**: architecture tiers (single-file → Vite+React+TS → Supabase), the No-Placeholder Law, security rules, the screen & UX law (hierarchy, confirm popups, toasts, states, start screen), mobile/touch, sound, performance.
-- **Custom Direction Extraction protocol**: the full methodology for turning your own screenshots/references into a new complete direction file — the same process every included direction was built with.
-- All demo files, future starter templates and asset packs, and updates.
+| | Free | Pro |
+|---|:---:|:---:|
+| Juicy Cartoon + Dark Fantasy directions | ✅ | ✅ |
+| Neon System · Pixel Art · Sci-Fi HUD directions | — | ✅ |
+| Game Construction layer (architecture, security, UX law, screens) | — | ✅ |
+| Custom Direction Extraction — turn YOUR screenshots into a new direction | — | ✅ |
+| All demo files ("one screen, five worlds") | — | ✅ |
+| Future starter templates & asset packs + updates | — | ✅ |
 
-→ [Get Artpass Pro](#) <!-- Gumroad/LemonSqueezy link -->
+<div align="center">
+
+[![Get Artpass Pro](https://img.shields.io/badge/Get_Artpass_Pro-%2429-F5A623?style=for-the-badge&logo=gumroad&logoColor=white)](https://senavi.gumroad.com/l/artpass-pro)
+
+</div>
 
 ## License
 
