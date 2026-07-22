@@ -20,25 +20,6 @@ Add the skill to Claude (Settings → Capabilities → Skills, or drop the folde
 
 One screen, rebuilt per direction with zero design instructions in the prompt — see the demos in the release assets / linked post.
 
-## ⭐ Artpass Pro
-
-The Free Edition is a genuine subset, not a crippled trial. **Artpass Pro** adds:
-
-| | Free | Pro |
-|---|:---:|:---:|
-| Juicy Cartoon + Dark Fantasy directions | ✅ | ✅ |
-| Neon System · Pixel Art · Sci-Fi HUD directions | — | ✅ |
-| Game Construction layer (architecture, security, UX law, screens) | — | ✅ |
-| Custom Direction Extraction — turn YOUR screenshots into a new direction | — | ✅ |
-| All demo files ("one screen, five worlds") | — | ✅ |
-| Future starter templates & asset packs + updates | — | ✅ |
-
-<div align="center">
-
-[![Get Artpass Pro](https://img.shields.io/badge/Get_Artpass_Pro-%2429-F5A623?style=for-the-badge&logo=gumroad&logoColor=white)](https://senavi.gumroad.com/l/artpass-pro)
-
-</div>
-
 ## License
 
 Free Edition: MIT for use in your games. Reselling or repackaging the skill files themselves is not allowed.
